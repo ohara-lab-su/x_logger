@@ -3,6 +3,12 @@
 [![English](https://img.shields.io/badge/lang-en-red.svg)](https://ohara-lab-su.github.io/x_logger/CHANGELOG.md)
 [![日本語](https://img.shields.io/badge/lang-ja-blue.svg)](https://ohara-lab-su.github.io/x_logger/CHANGELOG.ja.md)
 
+## v0.3.5 (2026-12-22)
+
+- ロガーのソースやサンプルを直接起動するときに、
+  `python` で選ばれた Python を使うようにした。
+  <!-- modified by Kengo NAKADA (kengo.nakada@gmail.com) -->
+
 ## v0.3.4 (2026-12-22)
 
 - パッケージの `__version__` と `version.py` の `version()` で、

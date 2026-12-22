@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v0.3.5 (2026-12-22)
+
+- Use the Python selected by `python` when running logger source files
+  and examples directly.
+  <!-- modified by Kengo NAKADA (kengo.nakada@gmail.com) -->
+
 ## v0.3.4 (2026-12-22)
 
 - Exposed the installed distribution version through the package
