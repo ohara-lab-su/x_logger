@@ -3,6 +3,12 @@
 [![English](https://img.shields.io/badge/lang-en-red.svg)](https://ohara-lab-su.github.io/x_logger/CHANGELOG.md)
 [![日本語](https://img.shields.io/badge/lang-ja-blue.svg)](https://ohara-lab-su.github.io/x_logger/CHANGELOG.ja.md)
 
+## v0.3.4 (2026-12-22)
+
+- パッケージの `__version__` と `version.py` の `version()` で、
+  インストールした配布物の版を取得できる。版番号は pyproject.toml で管理する。
+  <!-- modified by Kengo NAKADA (kengo.nakada@gmail.com) -->
+
 ## 2026.10.05, v0.3.0, nakada
 
 - v0.2.15 を基準に logger 構成を再設計

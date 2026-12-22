@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## v0.3.4 (2026-12-22)
+
+- Exposed the installed distribution version through the package
+  `__version__` and `version.py`'s `version()`. Manage the version in
+  pyproject.toml.
+  <!-- modified by Kengo NAKADA (kengo.nakada@gmail.com) -->
+
 ## 2026.10.05, v0.3.0, nakada
 
 - Redesigned the logger configuration based on v0.2.15.
