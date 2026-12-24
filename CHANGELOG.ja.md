@@ -3,6 +3,11 @@
 [![English](https://img.shields.io/badge/lang-en-red.svg)](https://ohara-lab-su.github.io/x_logger/CHANGELOG.md)
 [![日本語](https://img.shields.io/badge/lang-ja-blue.svg)](https://ohara-lab-su.github.io/x_logger/CHANGELOG.ja.md)
 
+## v0.3.6 (2026-12-24)
+
+- bugfix
+  <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
+
 ## v0.3.5 (2026-12-22)
 
 - ロガーのソースやサンプルを直接起動するときに、

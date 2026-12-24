@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## v0.3.6 (2026-12-24)
+
+- bugfix
+  <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
+
 ## v0.3.5 (2026-12-22)
 
 - Use the Python selected by `python` when running logger source files

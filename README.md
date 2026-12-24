@@ -104,3 +104,7 @@ Camera
 A future log-viewing server is envisioned to expose current and rotated logs over gRPC or similar protocols, using this logical logger name as its reference.
 
 XLogger is responsible for creating and storing logs, while the log-viewing server is responsible for exposing the stored logical log streams.
+
+## Author
+
+K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)

@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 #name = "x_logger"
 name = "xlogger-py"
 
-version = "0.3.5"
+version = "0.3.6"
 
 description = "Python logging utilities with named loggers, rotating files, and multiprocessing-safe centralized log output."
 authors = [
