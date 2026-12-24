@@ -133,3 +133,7 @@ Camera
 
 XLogger はログの生成と保存を担当し、ログ閲覧サーバーは保存された
 logical log stream の公開を担当します。
+
+## 作者
+
+K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
