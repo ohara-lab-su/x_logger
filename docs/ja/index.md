@@ -8,6 +8,13 @@
 [![Ohara Lab](https://img.shields.io/badge/Ohara%20Lab-Home-4B5563?logo=homeassistant&logoColor=white)](https://ohara-lab-su.github.io/)
 
 
+`XLogger` は Python プログラムの実行経過やエラーを画面とファイルに記録する。
+測定開始時の設定、測定の終了、異常が起きた箇所を時刻とともに残しておくと、
+後から一連の操作を追うことができる。
+
+起動時に出力先とログレベルを決め、同じロガーを処理ごとのクラスに渡す。
+長時間の測定でファイルを分けて保存する場合は、ローテーションを利用する。
+
 ```{toctree}
 :maxdepth: 3
 :caption: マニュアル
